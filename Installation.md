@@ -1,4 +1,4 @@
-Working villages can be [downloaded in minetest](#download-in-minetest), [downloaded from ContentDB](#ContentDB-download), [downloaded from GitHub](#GitHub-download) and [cloned from GitHub](#GitHub-clone).
+Working villages can be [downloaded in minetest](#download-in-minetest), [downloaded from ContentDB](#contentdb-download), [downloaded from GitHub](#github-download) and [cloned from GitHub](#github-clone).
 
 ## download in minetest
 When minetest is started working villages can be downloaded from the content tab. After selecting the content tab press "browse online content" and search for working_villages by clicking the install button the modpack is installed.
