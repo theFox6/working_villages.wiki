@@ -6,9 +6,9 @@ The plan is that the villagers are capable of building up villages by themselves
 This wiki contains descriptions for players as well as for modders.
 
 # contents
-* [installation](Installation.md)
-* [FAQ and troubleshooting](FAQ.md)
-* villages
+* [installation](Installation)
+* [FAQ and troubleshooting](FAQ)
+* [villages](Villages)
 * the building marker
 * villagers
 * jobs

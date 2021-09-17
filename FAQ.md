@@ -12,4 +12,4 @@ git submodule update --init
 
 If working villages was installed without modutil and you don't want to have modutil as a seperate mod you can put it into the modutil subfolder of working_villages.
 
-See [installation](Installation.md) for more details.
+See [installation](Installation) for more details.
