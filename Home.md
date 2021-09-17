@@ -6,7 +6,7 @@ The plan is that the villagers are capable of building up villages by themselves
 This wiki contains descriptions for players as well as for modders.
 
 # contents
-* installation
+* [installation](installation.md)
   * troubleshooting
 * villages
 * the building marker
